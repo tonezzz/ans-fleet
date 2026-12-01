@@ -72,3 +72,21 @@ To avoid typing your GitHub token on every push, use one of these methods:
 - **Git credential helper**: `git config --global credential.helper 'cache --timeout=3600'` caches the token for one hour.
 - **Ansible Vault**: store the token in `group_vars/all/secrets.yml` and have Ansible write it to `~/.git-credentials` via the `store` helper.
 - **libsecret / gnome-keyring**: use `git config --global credential.helper /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret` to store the token in your keyring.
+
+---
+
+## DEPRECATED — merged into chaba/ans-fleet → chaba/ansible (2026-12-01, OPS-1573)
+
+This repo has been consolidated into `chaba` at `ansible/`:
+
+- Roles → `ansible/roles/` (common, desktop, dev_tools, chrome, windsurf,
+  devin_kb, git_credentials, server, windows)
+- Playbooks → `ansible/playbooks/ubuntu_{desktop,server}.yml`,
+  `windows_setup.yml`
+- Inventory → top-level groups `ubuntu_desktops`, `ubuntu_servers`
+  (empty), `windows` (empty) in `ansible/inventory/hosts.yml`
+
+Use `github.com/tonezzz/chaba` `ansible/` going forward. This repo is
+archived read-only. The untracked `fix_session.sh` /
+`playbooks/fix_session.yml` debug scripts were intentionally not ported —
+see chaba card OPS-1575.
