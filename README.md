@@ -60,9 +60,9 @@ Every push and pull request to `main` is checked with `ansible-lint` via GitHub 
 ## Notes
 
 - Keep profile-specific variables in `group_vars/`.
-- The desktop playbook includes `common`, `desktop`, `dev_tools`, `chrome`, `windsurf`, `knowledge_base`, and `git_credentials` roles.
+- The desktop playbook includes `common`, `desktop`, `dev_tools`, `chrome`, `windsurf`, `devin_kb`, and `git_credentials` roles.
 - Add common tasks to the `common` role.
-- Extend `desktop`, `server`, `windows`, `dev_tools`, `chrome`, `windsurf`, `knowledge_base`, or `git_credentials` roles for each profile.
+- Extend `desktop`, `server`, `windows`, `dev_tools`, `chrome`, `windsurf`, `devin_kb`, or `git_credentials` roles for each profile.
 
 ## Credentials automation
 
